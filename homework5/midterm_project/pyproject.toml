@@ -1,0 +1,21 @@
+[project]
+name = "loan-approval-midterm"
+version = "0.1.0"
+description = "ML Zoomcamp midterm project: predicting loan approval for new applicants"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "fastapi==0.119.1",
+    "numpy==2.3.3",
+    "pandas==2.3.3",
+    "scikit-learn==1.7.2",
+    "uvicorn==0.38.0",
+]
+
+[dependency-groups]
+dev = [
+    "jupyter>=1.1",
+    "matplotlib>=3.10",
+    "seaborn>=0.13",
+    "requests>=2.32",
+    "xgboost==3.0.5",
+]
